@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Xianran Ba · Research in Mathematics &amp; AI</title>
-<meta name="description" content="Xianran Ba (巴贤燃) — Research in finite-population inference, combinatorics, and verifiable human-AI collaborative mathematics.">
+<meta name="description" content="Xianran Ba — Research in finite-population inference, combinatorics, and verifiable human-AI collaborative mathematics.">
 <style>
 *{box-sizing:border-box}
 :root{
@@ -24,7 +24,7 @@ body{
   margin:0;
   background:var(--bg);
   color:var(--ink);
-  font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   font-variant-numeric:tabular-nums;
   -webkit-font-smoothing:antialiased;
 }
@@ -32,7 +32,6 @@ a{color:var(--teal);text-decoration:none}
 a:hover{color:var(--teal-hover);text-decoration:underline}
 .wrap{max-width:860px;margin:0 auto;padding:28px clamp(18px,4vw,40px) 64px}
 
-/* Top bar */
 header.topbar{
   display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
   padding-bottom:14px;border-bottom:1.5px solid var(--ink);
@@ -42,18 +41,11 @@ header.topbar{
 nav.links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 nav.links a{color:var(--muted)}
 nav.links a:hover{color:var(--ink);text-decoration:none}
-button.lang-btn{
-  font:inherit;font-size:13px;font-weight:600;color:var(--ink);
-  background:var(--surface);border:1px solid var(--line);border-radius:7px;
-  padding:5px 12px;cursor:pointer;transition:border-color .15s,background .15s;
-}
-button.lang-btn:hover{border-color:var(--teal);background:var(--surface-tint)}
 
-/* Hero */
 .hero{padding:36px 0 28px}
 .hero h1{
   margin:0 0 8px;
-  font-family:Georgia,"Songti SC","Noto Serif SC",serif;
+  font-family:Georgia,"Times New Roman",serif;
   font-size:clamp(32px,5vw,46px);line-height:1.15;letter-spacing:-.02em;
 }
 .hero .sub{
@@ -74,15 +66,13 @@ button.lang-btn:hover{border-color:var(--teal);background:var(--surface-tint)}
 .pill .dot.orcid{background:#a6ce39}
 .pill .dot.hex{background:var(--rust)}
 
-/* Sections */
 section{padding:26px 0;border-top:1px solid var(--line)}
 section h2{
   margin:0 0 16px;
-  font-family:Georgia,"Songti SC","Noto Serif SC",serif;
+  font-family:Georgia,"Times New Roman",serif;
   font-size:24px;line-height:1.25;letter-spacing:-.01em;
 }
 
-/* Paper card */
 .card{
   background:var(--surface);border:1px solid var(--line);border-radius:14px;
   padding:24px 26px;box-shadow:var(--shadow);
@@ -98,7 +88,7 @@ section h2{
 .tag.neutral{background:#f3f5f6;color:var(--muted);border-color:#dde3e6}
 .card h3{
   margin:0 0 8px;
-  font-family:Georgia,"Songti SC","Noto Serif SC",serif;
+  font-family:Georgia,"Times New Roman",serif;
   font-size:22px;line-height:1.3;
 }
 .card p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
@@ -125,7 +115,6 @@ section h2{
 }
 .cite-box.open{display:block}
 
-/* Grid cards */
 .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .mini-card{
   background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;
@@ -133,7 +122,6 @@ section h2{
 .mini-card h4{margin:0 0 6px;font-size:16.5px;color:var(--ink)}
 .mini-card p{margin:0;font-size:14.5px;color:var(--muted)}
 
-/* Principles */
 .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .pillar{
   background:var(--surface-tint);border:1px solid #cce0d9;border-radius:12px;padding:18px 20px;
@@ -155,20 +143,19 @@ footer{
 <body>
 <div class="wrap">
   <header class="topbar">
-    <span class="brand" id="t-brand">XIANRAN BA · RESEARCH</span>
+    <span class="brand">XIANRAN BA · RESEARCH</span>
     <nav class="links">
-      <a href="#research" id="t-nav-research">Research</a>
-      <a href="#open-problems" id="t-nav-open">Open Problems</a>
-      <a href="#workflow" id="t-nav-work">Human–AI Workflow</a>
-      <button class="lang-btn" id="lang-toggle" type="button">中文</button>
+      <a href="#research">Research</a>
+      <a href="#open-problems">Open Problems</a>
+      <a href="#workflow">Human–AI Workflow</a>
     </nav>
   </header>
 
   <main>
     <div class="hero">
-      <h1 id="t-name">Xianran Ba</h1>
-      <p class="sub" id="t-sub">Graduate Student, Zhejiang University of Technology · Mathematics &amp; AI</p>
-      <p class="bio" id="t-bio">
+      <h1>Xianran Ba</h1>
+      <p class="sub">Graduate Student, Zhejiang University of Technology · Mathematics &amp; AI</p>
+      <p class="bio">
         Exploring finite-population inference, combinatorics, and open mathematical problems through verifiable human–AI collaboration. Every public release includes explicit derivations, exact reproducible scripts, and transparent provenance.
       </p>
       <div class="pill-row">
@@ -188,36 +175,36 @@ footer{
     </div>
 
     <section id="research">
-      <h2 id="t-sec-research">Research</h2>
+      <h2>Research</h2>
       <article class="card">
         <div class="card-meta">
           <span class="tag">Preprint v2.2 · 2026-12-25</span>
           <span class="tag neutral">DOI: 10.5281/zenodo.25631611</span>
           <span class="tag rust">hexagon:2612.07795</span>
-          <span class="tag neutral" id="t-badge-ai">AI-assisted · MIT / CC BY 4.0</span>
+          <span class="tag neutral">AI-assisted · MIT / CC BY 4.0</span>
         </div>
-        <h3 id="t-p1-title">The price of one bit in unbiased sum-quota sampling</h3>
-        <p id="t-p1-desc">
+        <h3>The price of one bit in unbiased sum-quota sampling</h3>
+        <p>
           A recipient sees sampled types and costs without labels, and receives a fixed-length deterministic message. In a heterogeneous sum-quota family, cutting the budget from two bits to one raises the equal-weight optimal risk by a fraction approaching 2/13 from above while the average absolute gap vanishes. We also establish sharp weight-ratio thresholds (≈ 2.27124 and 2.19621) where complete-sample message pairing changes the optimum for five and six symbols.
         </p>
         <div class="stats">
           <div>
-            <div class="stat-label" id="t-st1-l">Sharp 1-bit Relative Loss</div>
+            <div class="stat-label">Sharp 1-bit Relative Loss</div>
             <div class="stat-val">&gt; 2/13 (≈ 15.38%)</div>
           </div>
           <div>
-            <div class="stat-label" id="t-st2-l">Exact Checks</div>
+            <div class="stat-label">Exact Checks</div>
             <div class="stat-val">187,200 paths</div>
           </div>
           <div>
-            <div class="stat-label" id="t-st3-l">Forced-Pair Audits</div>
+            <div class="stat-label">Forced-Pair Audits</div>
             <div class="stat-val">130 exact cases</div>
           </div>
         </div>
         <div class="actions">
-          <a class="btn primary" href="https://catgpp.github.io/one-bit-sampling/demo.html" target="_blank" rel="noopener" id="t-btn-demo">Interactive 4-Unit Demo ↗</a>
-          <a class="btn" href="https://doi.org/10.5281/zenodo.25631611" target="_blank" rel="noopener" id="t-btn-pdf">Paper PDF (Zenodo) ↗</a>
-          <a class="btn" href="https://github.com/catgpp/one-bit-sampling" target="_blank" rel="noopener" id="t-btn-code">Code &amp; Verification ↗</a>
+          <a class="btn primary" href="https://catgpp.github.io/one-bit-sampling/demo.html" target="_blank" rel="noopener">Interactive 4-Unit Demo ↗</a>
+          <a class="btn" href="https://doi.org/10.5281/zenodo.25631611" target="_blank" rel="noopener">Paper PDF (Zenodo) ↗</a>
+          <a class="btn" href="https://github.com/catgpp/one-bit-sampling" target="_blank" rel="noopener">Code &amp; Verification ↗</a>
           <button class="btn" type="button" id="btn-bibtex">BibTeX</button>
         </div>
         <pre class="cite-box" id="bibtex-box">@misc{ba2026onebitsampling,
@@ -235,144 +222,57 @@ footer{
     </section>
 
     <section id="open-problems">
-      <h2 id="t-sec-open">Open Problems &amp; Ongoing Explorations</h2>
+      <h2>Open Problems &amp; Ongoing Explorations</h2>
       <div class="grid-2">
         <div class="mini-card">
-          <h4 id="t-op1-t">Randomized Protocols &amp; Shared Randomness</h4>
-          <p id="t-op1-d">Investigating how shared vs. private randomness changes the minimum communication budget and unbiased risk in sum-quota sampling beyond deterministic tables.</p>
+          <h4>Randomized Protocols &amp; Shared Randomness</h4>
+          <p>Investigating how shared vs. private randomness changes the minimum communication budget and unbiased risk in sum-quota sampling beyond deterministic tables.</p>
         </div>
         <div class="mini-card">
-          <h4 id="t-op2-t">Perfect Sequence Covering Arrays (PSCA)</h4>
-          <p id="t-op2-d">Computational and structural exploration of small-row constructions and symmetry-breaking lower bounds for 9-symbol sequence covering arrays.</p>
+          <h4>Perfect Sequence Covering Arrays (PSCA)</h4>
+          <p>Computational and structural exploration of small-row constructions and symmetry-breaking lower bounds for 9-symbol sequence covering arrays.</p>
         </div>
       </div>
     </section>
 
     <section id="workflow">
-      <h2 id="t-sec-work">Human–AI Research Principles</h2>
+      <h2>Human–AI Research Principles</h2>
       <div class="pillars">
         <div class="pillar">
-          <h4 id="t-w1-t">1. Human Direction</h4>
-          <p id="t-w1-d">Formulating questions, orchestrating multi-model exploration (ChatGPT, Codex, DeepSeek, Gemini), and taking full responsibility for every public claim.</p>
+          <h4>1. Human Direction</h4>
+          <p>Formulating questions, orchestrating multi-model exploration (ChatGPT, Codex, DeepSeek, Gemini), and taking full responsibility for every public claim.</p>
         </div>
         <div class="pillar">
-          <h4 id="t-w2-t">2. Exact Verification</h4>
-          <p id="t-w2-d">Every released draft ships with standalone, dependency-free exact rational scripts so any reader can independently audit finite cases and certificates.</p>
+          <h4>2. Exact Verification</h4>
+          <p>Every released draft ships with standalone, dependency-free exact rational scripts so any reader can independently audit finite cases and certificates.</p>
         </div>
         <div class="pillar">
-          <h4 id="t-w3-t">3. Open Provenance</h4>
-          <p id="t-w3-d">Explicit AI contribution disclosure, open licensing (MIT / CC BY 4.0), and permanent public archiving across GitHub, Zenodo, and Hexagon.</p>
+          <h4>3. Open Provenance</h4>
+          <p>Explicit AI contribution disclosure, open licensing (MIT / CC BY 4.0), and permanent public archiving across GitHub, Zenodo, and Hexagon.</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <span id="t-foot-l">© 2026 Xianran Ba (巴贤燃) · Zhejiang University of Technology</span>
-    <span id="t-foot-r">Hosted on GitHub Pages · Counterexamples &amp; discussions welcome on GitHub</span>
+    <span>© 2026 Xianran Ba · Zhejiang University of Technology</span>
+    <span>Hosted on GitHub Pages · Counterexamples &amp; discussions welcome on GitHub</span>
   </footer>
 </div>
 
 <script>
 "use strict";
-const copy = {
-  en: {
-    langBtn: "中文",
-    "t-brand": "XIANRAN BA · RESEARCH",
-    "t-nav-research": "Research",
-    "t-nav-open": "Open Problems",
-    "t-nav-work": "Human–AI Workflow",
-    "t-name": "Xianran Ba",
-    "t-sub": "Graduate Student, Zhejiang University of Technology · Mathematics & AI",
-    "t-bio": "Exploring finite-population inference, combinatorics, and open mathematical problems through verifiable human–AI collaboration. Every public release includes explicit derivations, exact reproducible scripts, and transparent provenance.",
-    "t-sec-research": "Research",
-    "t-badge-ai": "AI-assisted · MIT / CC BY 4.0",
-    "t-p1-title": "The price of one bit in unbiased sum-quota sampling",
-    "t-p1-desc": "A recipient sees sampled types and costs without labels, and receives a fixed-length deterministic message. In a heterogeneous sum-quota family, cutting the budget from two bits to one raises the equal-weight optimal risk by a fraction approaching 2/13 from above while the average absolute gap vanishes. We also establish sharp weight-ratio thresholds (≈ 2.27124 and 2.19621) where complete-sample message pairing changes the optimum for five and six symbols.",
-    "t-st1-l": "Sharp 1-bit Relative Loss",
-    "t-st2-l": "Exact Checks",
-    "t-st3-l": "Forced-Pair Audits",
-    "t-btn-demo": "Interactive 4-Unit Demo ↗",
-    "t-btn-pdf": "Paper PDF (Zenodo) ↗",
-    "t-btn-code": "Code & Verification ↗",
-    "t-sec-open": "Open Problems & Ongoing Explorations",
-    "t-op1-t": "Randomized Protocols & Shared Randomness",
-    "t-op1-d": "Investigating how shared vs. private randomness changes the minimum communication budget and unbiased risk in sum-quota sampling beyond deterministic tables.",
-    "t-op2-t": "Perfect Sequence Covering Arrays (PSCA)",
-    "t-op2-d": "Computational and structural exploration of small-row constructions and symmetry-breaking lower bounds for 9-symbol sequence covering arrays.",
-    "t-sec-work": "Human–AI Research Principles",
-    "t-w1-t": "1. Human Direction",
-    "t-w1-d": "Formulating questions, orchestrating multi-model exploration (ChatGPT, Codex, DeepSeek, Gemini), and taking full responsibility for every public claim.",
-    "t-w2-t": "2. Exact Verification",
-    "t-w2-d": "Every released draft ships with standalone, dependency-free exact rational scripts so any reader can independently audit finite cases and certificates.",
-    "t-w3-t": "3. Open Provenance",
-    "t-w3-d": "Explicit AI contribution disclosure, open licensing (MIT / CC BY 4.0), and permanent public archiving across GitHub, Zenodo, and Hexagon.",
-    "t-foot-l": "© 2026 Xianran Ba (巴贤燃) · Zhejiang University of Technology",
-    "t-foot-r": "Hosted on GitHub Pages · Counterexamples & discussions welcome on GitHub"
-  },
-  zh: {
-    langBtn: "English",
-    "t-brand": "巴贤燃 · 个人研究主页",
-    "t-nav-research": "研究成果",
-    "t-nav-open": "开放问题",
-    "t-nav-work": "人机协作原则",
-    "t-name": "巴贤燃 (Xianran Ba)",
-    "t-sub": "浙江工业大学硕士研究生 · 数学与人工智能交叉探索",
-    "t-bio": "探索有限总体无偏推断、组合数学与开放数学问题，实践可独立验证的人机协作研究。每一份公开稿件均附完整推导、零依赖精确复算代码与透明的 AI 参与说明。",
-    "t-sec-research": "研究成果",
-    "t-badge-ai": "AI 深度参与 · MIT / CC BY 4.0",
-    "t-p1-title": "The price of one bit in unbiased sum-quota sampling（无偏和配额抽样中一比特的代价）",
-    "t-p1-desc": "接收者只看到匿名样本类型与费用，并收到一条定长确定性消息。在一类异质和配额抽样模型中，等权下将通信预算从两位减到一位，最优风险相对增幅从上方逼近 2/13，平均绝对差趋于零；并给出 5 符号与 6 符号下完整样本消息配对约束改变最优解的精确权重比阈值（约 2.27124 与 2.19621）。",
-    "t-st1-l": "等权一位相对损失下界",
-    "t-st2-l": "精确路径枚举",
-    "t-st3-l": "强制配对核算",
-    "t-btn-demo": "在线四人交互演示 ↗",
-    "t-btn-pdf": "论文 PDF 与 DOI (Zenodo) ↗",
-    "t-btn-code": "GitHub 源码与复现 ↗",
-    "t-sec-open": "开放问题与进行中的探索",
-    "t-op1-t": "随机通信协议与共享随机性",
-    "t-op1-d": "研究突破确定性编码表之后，共享随机位与私有随机性如何改变无偏和配额抽样的最小通信代价与风险边界。",
-    "t-op2-t": "完美序列覆盖阵列（PSCA）",
-    "t-op2-d": "围绕 9 符号完美序列覆盖阵列的小行数构造与对称破缺排除展开计算与组合结构探索。",
-    "t-sec-work": "人机协作研究原则",
-    "t-w1-t": "1. 人类主导与负责",
-    "t-w1-d": "由本人选定问题边界，组织 ChatGPT、Codex、DeepSeek 与 Gemini 协同推导与交叉核验，并对公开主张承担全部责任。",
-    "t-w2-t": "2. 精确可复算验证",
-    "t-w2-d": "每份公开发布的研究稿均附带零第三方依赖的精确有理数验证脚本，方便任何读者独立复算有限情形与证书。",
-    "t-w3-t": "3. 透明溯源与归档",
-    "t-w3-d": "如实披露 AI 参与范围，明确开放许可（代码 MIT / 论文 CC BY 4.0），并通过 GitHub、Zenodo 与 Hexagon 永久归档。",
-    "t-foot-l": "© 2026 巴贤燃 (Xianran Ba) · 浙江工业大学",
-    "t-foot-r": "托管于 GitHub Pages · 欢迎在 GitHub 提出反例与讨论"
-  }
-};
-
-let lang = (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
-function render() {
-  const dict = copy[lang];
-  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-  document.getElementById("lang-toggle").textContent = dict.langBtn;
-  for (const [id, text] of Object.entries(dict)) {
-    if (id === "langBtn") continue;
-    const el = document.getElementById(id);
-    if (el) el.textContent = text;
-  }
-}
-document.getElementById("lang-toggle").addEventListener("click", () => {
-  lang = lang === "en" ? "zh" : "en";
-  render();
-});
 const bibBtn = document.getElementById("btn-bibtex");
 const bibBox = document.getElementById("bibtex-box");
 bibBtn.addEventListener("click", () => {
   bibBox.classList.toggle("open");
   if (bibBox.classList.contains("open") && navigator.clipboard) {
     navigator.clipboard.writeText(bibBox.textContent).then(() => {
-      bibBtn.textContent = lang === "zh" ? "已复制 BibTeX ✓" : "Copied BibTeX ✓";
+      bibBtn.textContent = "Copied BibTeX ✓";
       setTimeout(() => { bibBtn.textContent = "BibTeX"; }, 1800);
     }).catch(() => {});
   }
 });
-render();
 </script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-# Xianran Ba (巴贤燃) · Personal Research Homepage
+# Xianran Ba · Personal Research Homepage
 
 Live site: **https://catgpp.github.io**
 
